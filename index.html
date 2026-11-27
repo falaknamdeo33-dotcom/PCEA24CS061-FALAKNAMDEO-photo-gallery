@@ -1,0 +1,83 @@
+<!doctype html>
+  <html lang="en">
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <meta
+        name="description"
+        content="A colorful gallery of destinations for your next adventure."
+      />
+      <title>Wanderlust — Places to Explore</title>
+    <link rel="stylesheet" href="style.css" />
+      <script src="script.js" defer></script>
+    </head>
+    <body>
+      <main class="page">
+        <header class="intro">
+          <p class="eyebrow">A little inspiration for your next trip</p>
+          <h1>Find your somewhere</h1>
+        <p class="subtitle">Six places, endless ways to wander.</p>
+        </header>
+
+        <section class="gallery" aria-label="Travel destinations">
+          <button
+            class="tile"
+            type="button"
+            style="background: linear-gradient(135deg, #274c77, #a3cef1)"
+          >
+            <span>Mountain</span>
+          </button>
+          <button
+            class="tile"
+            type="button"
+            style="background: linear-gradient(135deg, #00a6a6, #f4d35e)"
+          >
+            <span>Beach</span>
+          </button>
+          <button
+            class="tile"
+            type="button"
+            style="background: linear-gradient(135deg, #14532d, #84a98c)"
+          >
+            <span>Forest</span>
+          </button>
+          <button
+            class="tile"
+            type="button"
+            style="background: linear-gradient(135deg, #9c4221, #f6ad55)"
+          >
+            <span>Desert</span>
+          </button>
+          <button
+            class="tile"
+            type="button"
+            style="background: linear-gradient(135deg, #4338ca, #f472b6)"
+          >
+            <span>City</span>
+          </button>
+          <button
+            class="tile"
+            type="button"
+            style="background: linear-gradient(135deg, #0369a1, #67e8f9)"
+          >
+            <span>Lake</span>
+          </button>
+        </section>
+      </main>
+
+      <div
+        class="lightbox hidden"
+        id="lightbox"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Destination preview"
+      >
+        <button class="close-button" type="button" aria-label="Close preview">
+          &times;
+      </button>
+              <div class="large-tile" id="large-tile">
+                <span id="large-title"></span>
+              </div>
+            </div>
+          </body>
+        </html>
